@@ -1,0 +1,96 @@
+{
+  "craft": "Dunastrauss",
+  "part_count": 56,
+  "crew": 0,
+  "mass_t": 62.726,
+  "sea_level_launch_twr": 1.74,
+  "skycrane_duna_twr": 9.67,
+  "rover_mass_t": 0.56,
+  "parachutes": 1,
+  "fairing": {
+    "profile_h_r_m": [
+      [
+        0,
+        0.625
+      ],
+      [
+        0.04,
+        1.8
+      ],
+      [
+        1.5,
+        1.8
+      ],
+      [
+        1.7,
+        1.3
+      ],
+      [
+        2.55,
+        1.25
+      ],
+      [
+        2.95,
+        1.1
+      ],
+      [
+        3.35,
+        0.6
+      ],
+      [
+        3.55,
+        0.3
+      ]
+    ],
+    "payload_measured_in_game": "2026-12-07"
+  },
+  "ideal_vacuum_delta_v_m_s": {
+    "parallel_booster_burn": 1025,
+    "remaining_core": 2935,
+    "transfer": 2586,
+    "skycrane": 1671
+  },
+  "needed_m_s": {
+    "ejection": 1055,
+    "corrections": 100,
+    "capture_low_orbit": 652,
+    "landing": 300,
+    "source": "Dunabussard planner, first window; landing from Dunabussard flights 2-3 (~170-300 m/s)"
+  },
+  "masses_t": {
+    "crane": {
+      "wet": 1.691,
+      "dry": 0.691,
+      "propellant": 1.0
+    },
+    "rover": {
+      "wet": 0.56,
+      "dry": 0.56,
+      "propellant": 0.0
+    },
+    "transfer": {
+      "wet": 5.234999999999999,
+      "dry": 1.235,
+      "propellant": 4.0
+    },
+    "core": {
+      "wet": 39.540000000000006,
+      "dry": 7.539999999999999,
+      "propellant": 32.0
+    },
+    "booster": {
+      "wet": 15.699999999999998,
+      "dry": 3.1599999999999997,
+      "propellant": 12.54
+    }
+  },
+  "stages": {
+    "5": "Skipper + 2 Thumper: launch",
+    "4": "Separate boosters + ignite 4 Sepratrons",
+    "3": "Jettison payload fairing (above the atmosphere)",
+    "2": "Separate core + ignite transfer Terrier",
+    "1": "Separate transfer stage + ignite 4 skycrane 24-77s",
+    "0": "Parachute (rover release is not staged)"
+  },
+  "validation": "Static checks by this script only; not yet loaded or flown in the game."
+}
