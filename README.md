@@ -4,6 +4,8 @@
 
 **Dunastrauss** lands a small rover on Duna, KSP's Mars, and drives it.
 
+![The Dunastrauss rover on Duna](docs/rover-on-duna.png)
+
 The landing reuses what [Dunabussard](https://github.com/toczler/ksp-dunabussard) proved:
 the same transfer stage, course search, capture, deorbit and engine landing, which
 landed three times with more than 1,500 m/s left. That margin pays for the heavier payload.
@@ -29,6 +31,13 @@ transfer window, three course corrections, capture at 165 km, deorbit, engine la
 5,772 m altitude with 917 m/s left in the crane, release, rover drives 300 m to its waypoint.
 From the same landing site the rover also drove 1,000 m (up to 4.7 m/s, over a 23° slope);
 all 17 rover parts stayed intact.
+
+| | |
+|---|---|
+| ![Skycrane landed on Duna, rover still attached](docs/skycrane-landed.png) | ![Rover after the 1,000 m drive](docs/rover-after-1000-m.png) |
+| Landed: skycrane with the rover underneath | After the 1,000 m drive |
+
+![Dunastrauss on the launch pad](docs/dunastrauss-on-the-pad.png)
 
 Part of a series of Kerbal Space Program missions flown by Python autopilots through
 [kRPC](https://krpc.github.io/krpc/) (KSP 1.12.5, kRPC 0.6.0): [Munfalke 1](https://github.com/toczler/ksp-munfalke)
